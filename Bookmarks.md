@@ -1,11 +1,3 @@
-Bookmarks
----------
-
-##### 굳이 말하자면, Google과 StackOverflow는 사랑입니다.
-
----
-
-
 ### Python
 ###### [점프 투 파이썬](https://wikidocs.net/book/1) - 박응용
 ###### [A Byte of Python (한국어)](http://byteofpython-korean.sourceforge.net/byte_of_python.html) - Swaroop
