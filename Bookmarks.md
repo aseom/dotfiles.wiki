@@ -44,10 +44,10 @@
 ### Vim
 ###### [VIM을 사용하자](http://play.joinc.co.kr/w/Site/Vim/Documents/UsedVim) - 윤상배
 ###### [[VIM] 화면 나누기 및 버퍼 관리](http://anster.tistory.com/64) - Old Lisper
-###### [vi Complete Key Binding List](http://hea-www.harvard.edu/~fine/Tech/vi.html) - Tom Fine
+###### [Vimcasts](http://vimcasts.org) - Drew Neil
+###### [Learn Vimscript the Hard Way](http://learnvimscriptthehardway.stevelosh.com) - Steve Losh
 ###### [Vi and Vim Editor: 12 Powerful Find and Replace Examples](http://www.thegeekstuff.com/2009/04/vi-vim-editor-search-and-replace-examples/) - Sathiyamoorthy
 ###### [Manage Your Vim Plugins Using Pathogen and Git Submodules](http://jirichara.com/manage-your-vim-plugins-using-pathogen-and-git-submodules) - Jiri Chara
-###### [Learn Vimscript the Hard Way](http://learnvimscriptthehardway.stevelosh.com) - Steve Losh
 ###### [Making Vim Pretty With Custom Colors](http://andrewradev.com/2011/08/06/making-vim-pretty-with-custom-colors/) - Andrew's Blog
 
 
@@ -57,6 +57,7 @@
 
 ### Git
 ###### [Pro Git book (한국어)](https://git-scm.com/book/ko/v2) - Scott Chacon, Ben Straub
+###### [누구나 쉽게 이해할 수 있는 Git 입문](https://backlogtool.com/git-guide/kr/contents/) - Backlog
 ###### [Git 명령어 정리](http://blog.outsider.ne.kr/572) - Outsider's Dev Story
 
 
