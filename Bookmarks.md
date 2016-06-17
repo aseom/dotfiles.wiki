@@ -1,5 +1,11 @@
 ### JavaScript
 ###### [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) - MDN
+###### [JavaScript Promises (한국어)](http://www.html5rocks.com/ko/tutorials/es6/promises/) - HTML5 Rocks
+###### [Callback Hell 과 Promise Pattern](https://medium.com/@pitzcarraldo/callback-hell-과-promise-pattern-471976ffd139) - Cho Minkyu
+###### [Promise Anti-patterns](http://taoofcode.net/promise-anti-patterns/) - Tao of Code
+###### [OOP in JS](http://phrogz.net/js/classes/OOPinJS.html) - Gavin Kistner
+###### [JavaScript Scope 이해와 활용](http://www.nextree.co.kr/p7363/) - 서지수
+###### [Building command line tools with Node.js](https://developer.atlassian.com/blog/2015/11/scripting-with-node/) - Tim Pettersen
 
 ### Python
 ###### [점프 투 파이썬](https://wikidocs.net/book/1) - 박응용
@@ -69,11 +75,12 @@
 ###### [WEBDIR](http://webdir.tistory.com) - CentOS, Ubuntu 관련 내용 위주의 블로그
 ###### [Outsider's Dev Story](https://blog.outsider.ne.kr) - Outsider
 ###### [Nolboo's Blog](http://nolboo.github.io) - Nolboo
+###### [한국어 번역글 위키](https://github.com/nolboo/nolboo.github.io/wiki) - Nolboo
 ###### [ITEM4.GITHUB.IO](https://item4.github.io) - item4
 ###### [/usr/lib/libsora.so](https://libsora.so) - if1live
 
 ### Uncategorized
-###### [한국어 번역글 위키](https://github.com/nolboo/nolboo.github.io/wiki) - Nolboo
+###### [Graphemica](http://graphemica.com/characters) - Unicode Characters
 ###### [ansi codes](http://bluesock.org/~willg/dev/ansi.html) - ANSI escape sequences
 ###### [Xterm 256color mode color chart](https://gist.github.com/jasonm23/2868981) - jasonm23
 ###### [terminal.sexy](http://terminal.sexy/) - Terminal Color Scheme Designer
