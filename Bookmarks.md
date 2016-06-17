@@ -4,8 +4,8 @@
 ###### [Callback Hell 과 Promise Pattern](https://medium.com/@pitzcarraldo/callback-hell-과-promise-pattern-471976ffd139) - Cho Minkyu
 ###### [Promise Anti-patterns](http://taoofcode.net/promise-anti-patterns/) - Tao of Code
 ###### [OOP in JS](http://phrogz.net/js/classes/OOPinJS.html) - Gavin Kistner
-###### [JavaScript Scope 이해와 활용](http://www.nextree.co.kr/p7363/) - 서지수
-###### [Building command line tools with Node.js](https://developer.atlassian.com/blog/2015/11/scripting-with-node/) - Tim Pettersen
+###### [JavaScript: Scope 이해와 활용](http://www.nextree.co.kr/p7363/) - 서지수, NEXTREE
+###### [Building command line tools with Node.js](https://developer.atlassian.com/blog/2015/11/scripting-with-node/) - Tim Pettersen, Atlassian
 
 ### Python
 ###### [점프 투 파이썬](https://wikidocs.net/book/1) - 박응용
@@ -60,8 +60,8 @@
 
 ### Docker
 ###### [가장 빨리 만나는 Docker](http://pyrasis.com/docker.html) - Lee, Jae-Hong
-###### [도커(Docker) 튜토리얼 : 깐 김에 배포까지](http://blog.nacyot.com/articles/2014-01-27-easy-deploy-with-docker/) - nacyot의 프로그래밍 이야기
-###### [How To Run Nginx in a Docker Container on Ubuntu 14.04](https://www.digitalocean.com/community/tutorials/how-to-run-nginx-in-a-docker-container-on-ubuntu-14-04) - Thomas Taege
+###### [도커(Docker) 튜토리얼: 깐 김에 배포까지](http://blog.nacyot.com/articles/2014-01-27-easy-deploy-with-docker/) - nacyot의 프로그래밍 이야기
+###### [How To Run Nginx in a Docker Container on Ubuntu 14.04](https://www.digitalocean.com/community/tutorials/how-to-run-nginx-in-a-docker-container-on-ubuntu-14-04) - Thomas Taege, DigitalOcean
 
 ### 기타 Linux 관련
 ###### [Tmux 입문자님들을 위해](http://nodeqa.com/nodejs_ref/99)
