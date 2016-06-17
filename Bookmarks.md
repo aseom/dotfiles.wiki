@@ -43,13 +43,14 @@
 ###### [Git 명령어 정리](http://blog.outsider.ne.kr/572) - Outsider's Dev Story
 
 ### Vim
-###### [VIM을 사용하자](http://play.joinc.co.kr/w/Site/Vim/Documents/UsedVim) - 윤상배
-###### [[VIM] 화면 나누기 및 버퍼 관리](http://anster.tistory.com/64) - Old Lisper
 ###### [Vimcasts](http://vimcasts.org) - Drew Neil
 ###### [Learn Vimscript the Hard Way](http://learnvimscriptthehardway.stevelosh.com) - Steve Losh
+###### [Vim Regular Expressions 101](http://vimregex.com) - Oleg Raisky
 ###### [Vi and Vim Editor: 12 Powerful Find and Replace Examples](http://www.thegeekstuff.com/2009/04/vi-vim-editor-search-and-replace-examples/) - Sathiyamoorthy
 ###### [Manage Your Vim Plugins Using Pathogen and Git Submodules](http://jirichara.com/manage-your-vim-plugins-using-pathogen-and-git-submodules) - Jiri Chara
 ###### [Making Vim Pretty With Custom Colors](http://andrewradev.com/2011/08/06/making-vim-pretty-with-custom-colors/) - Andrew's Blog
+###### [VIM을 사용하자](http://play.joinc.co.kr/w/Site/Vim/Documents/UsedVim) - 윤상배
+###### [[VIM] 화면 나누기 및 버퍼 관리](http://anster.tistory.com/64) - Old Lisper
 
 ### Docker
 ###### [가장 빨리 만나는 Docker](http://pyrasis.com/docker.html) - Lee, Jae-Hong
