@@ -1,9 +1,9 @@
-###### Bookmarks
+##### Bookmarks
 
-- Hello World!
-- Tools, DevOps
-- Misc.
+* [Hello World!](https://github.com/aseom/dotfiles/wiki/Bookmarks#hello-world)
+* [Tools, DevOps](https://github.com/aseom/dotfiles/wiki/Bookmarks#tools-devops)
+* [Misc.](https://github.com/aseom/dotfiles/wiki/Bookmarks#misc)
 
-###### Cheatsheet
+##### Cheatsheet
 
-- Survival English
+* [Survival English](https://github.com/aseom/dotfiles/wiki/Cheatsheet#survival-english)
