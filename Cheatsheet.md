@@ -9,5 +9,5 @@
 'when ~' 구문, 즉 분사구문에서 주어와 be 동사를 생략하고 동사를 ~ing 형태로 쓸 수 있음.  
 이와 비슷하게, 주어와 should 등의 조동사를 생략하고 동사앞에 to를 붙이는 형태로 쓸 수 있음. ([참조](http://www.ybmbooks.com/reader/question/question_view_frm.asp?questionSEQ=139252))
 
-> when you choose which company you should support.  
-> when choosing which company to support.
+> when **you choose** which company **you should** support.  
+> when **choosing** which company **to** support.
