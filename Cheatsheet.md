@@ -4,7 +4,7 @@
 과거의 일이 현재까지 영향을 준다면 현재 완료 시제(have p.p.)를 씀. ([참조](https://opentutorials.org/module/302))
 
 > I writed code. (과거, 나는 코드를 썼음)  
-> I've just have lunch. (현재 완료, 나는 방금 밥을 먹어서 현재 배가 부름)
+> I've just had lunch. (현재 완료, 나는 방금 밥을 먹어서 현재 배가 부름)
 
 'when ~'과 같은 부사절에서,  
 주어를 생략하고 동사를 동명사로 바꿔 부사구로 쓸 수 있음. (동사를 포함하면 '절', 아니면 '구')  
