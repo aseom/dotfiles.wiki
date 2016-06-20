@@ -81,6 +81,13 @@
 ###### [ITEM4.GITHUB.IO](https://item4.github.io) - item4
 ###### [/usr/lib/libsora.so](https://libsora.so) - if1live
 
+#### English
+###### [영문법 - 영어의 12시제](https://opentutorials.org/module/302) - leezche, Opentutorials
+###### [영문법 - 영어의 5가지 문장 형식](https://opentutorials.org/module/645) - leezche, Opentutorials
+###### [영문법 - to부정사에서 동명사까지](https://opentutorials.org/module/647) - leezche, Opentutorials
+###### [영문법 - 부사와 부사절](https://opentutorials.org/module/659), [명사절](https://opentutorials.org/module/819), [전치사](https://opentutorials.org/module/658/5358), [조동사](https://opentutorials.org/module/646), [수동태](https://opentutorials.org/module/913) - leezche, Opentutorials
+###### [개발자 영어](http://opentutorials.org/course/261) - 김나솔, Opentutorials
+
 #### Uncategorized
 ###### [Graphemica](http://graphemica.com/characters) - Unicode Characters
 ###### [ansi codes](http://bluesock.org/~willg/dev/ansi.html) - ANSI escape sequences
