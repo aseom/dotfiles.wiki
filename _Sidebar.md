@@ -6,4 +6,4 @@
 
 ##### Cheatsheet
 
-* [English](https://github.com/aseom/dotfiles/wiki/Cheatsheet#survival-english)
+* [English](https://github.com/aseom/dotfiles/wiki/Cheatsheet#english)
