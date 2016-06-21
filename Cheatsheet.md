@@ -13,13 +13,14 @@
 > I'm **slowly** driving a **small** car.
 
 전치사구(전치사+명사)는 문장이나 명사에 대해서 장소, 시간, 소유, 묘사 등의 추가적인 정보를 나타냄.  
-동사+전치사, 형용사+전치사는 'look up', 'interested in' 처럼 관용어(숙어)로 쓰인다.
+전치사구가 부사처럼 쓰이면 결국 부사구가 된다. (아마도?) 
 
 > I'm driving a car **on the road**.  
 > The car is **on the road**.
 
-'when ~'과 같은 부사절에서,  
-주어를 생략하고 동사를 동명사로 바꿔 부사구로 쓸 수 있음. (동사를 포함하면 '절', 아니면 '구')
+부사절에서 주어를 생략하고 동사를 동명사로 바꾸면 부사구. (동사를 포함하면 '절', 아니면 '구')
 
 > Fasten your seat belt when **you drive** a car.  
 > Fasten your seat belt when **driving** a car.
+
+동사+전치사, 형용사+전치사는 'look up', 'interested in' 처럼 관용어(숙어)로 쓰인다.
