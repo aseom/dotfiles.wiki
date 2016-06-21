@@ -36,3 +36,8 @@ that 뒤에 주어가 빠진 문장이 따라온다면 **that은 주격 관계�
 자음(a,e,i,o,u) 앞에는 **'an'**, 모음 앞에는 **'a'**.  
 참고: ["귀찮은 관사 『a, an, the』 정복하기"](http://www.splashenglish.com/귀찮은-관사『a-an-the』정복하기/), ["명사가 개념이라면 관사 “a” 나 “the”는 필요한가?"](http://www.splashenglish.com/do-uncountable-nouns-need-the-article/)  
 참고 2: ["영어 관사(a/an, the)를 쓰면서 잘 틀리는 10가지 경우"](http://raccoonenglish.tistory.com/166)
+
+#### Expressions
+
+**부사:**  
+[basically, obviously, occasionally, etc...](http://gnomis.tistory.com/category/부사%20까발리기)
