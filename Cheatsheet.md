@@ -21,5 +21,5 @@
 'when ~'과 같은 부사절에서,  
 주어를 생략하고 동사를 동명사로 바꿔 부사구로 쓸 수 있음. (동사를 포함하면 '절', 아니면 '구')
 
-> Fasten your seatbelt when **you drive** a car.  
-> Fasten your seatbelt when **driving** a car.
+> Fasten your seat belt when **you drive** a car.  
+> Fasten your seat belt when **driving** a car.
