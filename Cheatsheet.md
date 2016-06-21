@@ -27,7 +27,8 @@
 동사+전치사, 형용사+전치사는 'look up', 'interested in' 처럼 관용어(숙어)로 쓰인다.
 
 that 뒤에 완전한 문장이 따라온다면, 명사절이 되어 주어나 목적어 따위로 쓰임, 이 때의 that은 접속사.  
-that 뒤에 주어가 빠진 문장이 따라온다면 that은 주격 관계대명사. 목적어가 빠졌으면 목적격 관계대명사.
+that 뒤에 주어가 빠진 문장이 따라온다면 that은 주격 관계대명사. 목적어가 빠졌으면 목적격 관계대명사.  
+(참고: ["접속사 that 과 관계대명사 that 의 간단한 비교"](http://m.blog.naver.com/gabang5/50137561399))
 
 > Everyone knows **that he loves music**. (know의 목적어 역할)  
 > It is the very music **that he loves**. (의미상 music을 꾸며주는 형용사 역할, 목적격)
