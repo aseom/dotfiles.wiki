@@ -39,5 +39,8 @@ that 뒤에 주어가 빠진 문장이 따라온다면 **that은 주격 관계�
 
 #### Expressions
 
-**부사:**  
+**Used in informal speech:**  
+be gonna (be going to), wanna (want to), kinda (kind of)
+
+**자주 쓰이는 부사:**  
 [basically, obviously, occasionally, etc...](http://gnomis.tistory.com/category/부사%20까발리기)
