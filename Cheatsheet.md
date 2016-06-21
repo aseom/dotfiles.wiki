@@ -1,7 +1,9 @@
-## Survival English
+## English
+
+#### Grammar
 
 과거에 무언가를 했고 현재의 상황은 중요치 않다면 과거 시제,  
-과거의 일이 현재까지 영향을 준다면 현재 완료 시제(have p.p.)를 씀. ([참조](https://opentutorials.org/module/302))
+과거의 일이 현재까지 영향을 준다면 현재 완료 시제(have p.p.)를 씀.
 
 > I **writed** code. (과거, 나는 코드를 썼음)  
 > I'**ve** just **had** lunch. (현재 완료, 나는 방금 밥을 먹어서 현재 배가 부름)
@@ -19,12 +21,10 @@
 > I'm driving a car **on the road**.  
 > The car is **on the road**.
 
-부사절에서 주어를 생략하고 동사를 동명사로 바꾸면 부사구. (동사를 포함하면 '[절](http://ilikeen.tistory.com/1387)', 아니면 '[구](http://ilikeen.tistory.com/1385)')
+[부사절](http://hakmalyoung.tistory.com/158)에서 주어를 생략하고 동사를 동명사로 바꾸면 부사구. (동사를 포함하면 ['절'](http://ilikeen.tistory.com/1387), 아니면 ['구'](http://ilikeen.tistory.com/1385))
 
 > Fasten your seat belt when **you drive** a car.  
 > Fasten your seat belt when **driving** a car.
-
-동사+전치사, 형용사+전치사는 'look up', 'interested in' 처럼 관용어(숙어)로 쓰인다.
 
 that 뒤에 완전한 문장이 따라온다면, 명사절이 되어 주어나 목적어 따위로 쓰임, 이 때의 that은 접속사.  
 that 뒤에 주어가 빠진 문장이 따라온다면 that은 주격 관계대명사. 목적어가 빠졌으면 목적격 관계대명사.  
