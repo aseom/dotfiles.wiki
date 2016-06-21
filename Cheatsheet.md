@@ -19,8 +19,7 @@
 > The car is **on the road**.
 
 'when ~'과 같은 부사절에서,  
-주어를 생략하고 동사를 동명사로 바꿔 부사구로 쓸 수 있음. (동사를 포함하면 '절', 아니면 '구')  
-이와 비슷하게, 주어와 should 등의 조동사를 생략하고 동사앞에 to를 붙이는 형태로 쓸 수 있음. ([참조](http://www.ybmbooks.com/reader/question/question_view_frm.asp?questionSEQ=139252))
+주어를 생략하고 동사를 동명사로 바꿔 부사구로 쓸 수 있음. (동사를 포함하면 '절', 아니면 '구')
 
-> when **you choose** which company **you should** support.  
-> when **choosing** which company **to** support.
+> Fasten your seatbelt when **you drive** a car.  
+> Fasten your seatbelt when **driving** a car.
