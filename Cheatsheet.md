@@ -6,7 +6,8 @@
 > I **writed** code. (과거, 나는 코드를 썼음)  
 > I'**ve** just **had** lunch. (현재 완료, 나는 방금 밥을 먹어서 현재 배가 부름)
 
-형용사는 명사를 꾸며주고, 부사는 문장 내의 자유로운 위치에서 동사(또는 형용사, 부사)를 꾸며준다.  
+형용사(adjective)는 명사를 꾸며주고,  
+부사(adverb)는 문장 내의 자유로운 위치에서 동사(또는 형용사, 부사)를 꾸며준다.  
 대부분의 경우 부사는 형용사+ly. (smooth: 매끄러운, smoothly: 매끄럽게)
 
 > I'm driving a **small** car **slowly**.  
@@ -18,7 +19,7 @@
 > I'm driving a car **on the road**.  
 > The car is **on the road**.
 
-부사절에서 주어를 생략하고 동사를 동명사로 바꾸면 부사구. (동사를 포함하면 '절', 아니면 '구')
+부사절에서 주어를 생략하고 동사를 동명사로 바꾸면 부사구. (동사를 포함하면 '[절](http://ilikeen.tistory.com/1387)', 아니면 '[구](http://ilikeen.tistory.com/1385)')
 
 > Fasten your seat belt when **you drive** a car.  
 > Fasten your seat belt when **driving** a car.
