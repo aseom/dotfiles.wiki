@@ -15,8 +15,7 @@
 > I'm driving a **small** car **slowly**.  
 > I'm **slowly** driving a **small** car.
 
-**전치사구(전치사+명사)**는 문장이나 명사에 대해서 장소, 시간, 소유, 묘사 등의 추가적인 정보를 나타냄.  
-전치사구가 부사처럼 쓰이면 결국 **부사구**가 된다. (아마도?) 
+**전치사+명사**는 부사나 형용사 역할로 장소, 시간, 소유, 묘사 등의 추가적인 정보를 나타냄.   
 
 > I'm driving a car **on the road**.  
 > The car is **on the road**.
@@ -25,22 +24,26 @@
 
 > Fasten your seat belt when **you drive** a car.  
 > Fasten your seat belt when **driving** a car.
+ 
+뒤따라오는 문장으로 **접속사** that과 **관계대명사**(which, who, that 등)을 구분. ([참고](http://m.blog.naver.com/gabang5/50137561399))
 
-that 뒤에 완전한 문장이 따라온다면, 명사절이 되어 주어나 목적어 따위로 쓰임, 이 때의 **that은 접속사**.  
-that 뒤에 주어가 빠진 문장이 따라온다면 **that은 주격 관계대명사**. 목적어가 빠졌으면 **목적격 관계대명사**.  
-(참고: ["접속사 that 과 관계대명사 that 의 간단한 비교"](http://m.blog.naver.com/gabang5/50137561399))
-
-> Everyone knows **that he loves music**. (know의 목적어 역할)  
-> It is the very music **that he loves**. (의미상 music을 꾸며주는 형용사 역할, 목적격)
+> Everyone knows **that** he loves music. (접속사 that 뒤에 완전한 문장)  
+> It is the very music **that** he loves. (목적격 관계대명사, He loves **that**)  
+> I like my smart phone **that** has various funtions. (주격 관계대명사, **that** has ...)
 
 자음(a,e,i,o,u) 앞에는 **'an'**, 모음 앞에는 **'a'**.  
-참고: ["귀찮은 관사 『a, an, the』 정복하기"](http://www.splashenglish.com/귀찮은-관사『a-an-the』정복하기/), ["명사가 개념이라면 관사 “a” 나 “the”는 필요한가?"](http://www.splashenglish.com/do-uncountable-nouns-need-the-article/)  
-참고 2: ["영어 관사(a/an, the)를 쓰면서 잘 틀리는 10가지 경우"](http://raccoonenglish.tistory.com/166)
+참고: ["영어 관사(a/an, the)를 쓰면서 잘 틀리는 10가지 경우"](http://raccoonenglish.tistory.com/166)
 
 #### Expressions
 
-**Used in informal speech:**  
-be gonna (be going to), wanna (want to), kinda (kind of)
+##### Used in informal speech
+* be gonna (be going to)
+* wanna (want to)
+* kinda (kind of)
 
-**자주 쓰이는 부사:**  
-[basically, obviously, occasionally, etc...](http://gnomis.tistory.com/category/부사%20까발리기)
+##### 자주 쓰이는 부사
+* basically (기본적으로, 근본적으로, 원래)
+* obviously (명백히, 분명히, 확실히)
+* definitely (명확히, 단호하게, 한정적으로)
+* technically (엄밀히 말하면, 기술적으로)
+* occasionally (가끔, 때때로, 이따금)
