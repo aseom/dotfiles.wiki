@@ -2,48 +2,43 @@
 
 #### Grammar
 
-과거에 무언가를 했고 현재의 상황은 중요치 않다면 **과거 시제**,  
-과거의 일이 현재까지 영향을 준다면 **현재 완료 시제(have p.p.)**를 씀.
-
-> I **writed** code. (과거, 나는 코드를 썼음)  
-> I'**ve** just **had** lunch. (현재 완료, 나는 방금 밥을 먹어서 현재 배가 부름)
-
 **형용사(adjective)**는 명사를 꾸며주고,  
-**부사(adverb)**는 문장 내의 자유로운 위치에서 동사(또는 형용사, 부사)를 꾸며준다.  
-대부분의 경우 부사는 형용사+ly. (smooth: 매끄러운, smoothly: 매끄럽게)
+**부사(adverb)**는 문장 내의 자유로운 위치에서 동사(또는 형용사, 부사)를 꾸며준다.
 
-> I'm driving a **small** car **slowly**.  
-> I'm **slowly** driving a **small** car.
+**절(clause)**는 동사를 포함하고, **구(phrase)**는 포함하지 않는다.  
+전치사와 명사가 붙어서 부사 역할을 하면 결국 이게 **부사구**. 이런식으로 생각하면 됨.
 
-**전치사+명사**는 부사나 형용사 역할로 장소, 시간, 소유, 묘사 등의 추가적인 정보를 나타냄.   
+사과라는 존재는 **apple**, 사과의 인스턴스는 **an apple**, 알려진 어떤 사과는 **the apple**.  
+자음(a/e/i/o/u) 앞에는 **an**, 모음 앞에는 **a**. 익숙해지면 저절로 되는 것.
 
-> I'm driving a car **on the road**.  
-> The car is **on the road**.
+이미 발생한 이벤트가 현재까지 유효하면 **현재 완료 시제(have + 과거분사)**가 자연스럽다.
 
-**[부사절](http://hakmalyoung.tistory.com/158)**에서 주어를 생략하고 동사를 동명사로 바꾸면 **부사구**. (동사를 포함하면 ['절'](http://ilikeen.tistory.com/1387), 아니면 ['구'](http://ilikeen.tistory.com/1385))
-
-> Fasten your seat belt when **you drive** a car.  
-> Fasten your seat belt when **driving** a car.
+> I'**ve** just **had** lunch. (나는 방금 밥을 먹어서 지금도 배가 부르니까)
  
-뒤따라오는 문장으로 **접속사** that과 **관계대명사**(which, who, that 등)을 구분. ([참고](http://m.blog.naver.com/gabang5/50137561399))
+접속사로 쓰인 that과 **관계대명사(that, what, which, who 등)**의 비교.
 
-> Everyone knows **that** he loves music. (접속사 that 뒤에 완전한 문장)  
-> It is the very music **that** he loves. (목적격 관계대명사, He loves **that**)  
-> I like my smart phone **that** has various funtions. (주격 관계대명사, **that** has ...)
+> Everyone knows **that** I love Apple. (뒤에 완전한 문장이 붙었으니 그냥 접속사)  
+> An iPhone **that** has a Lightning port. (**That** has ~, 주격 관계대명사)  
+> A MacBook **that** I first coded on. (I coded on **that**, 목적격 관계대명사)
 
-자음(a,e,i,o,u) 앞에는 **'an'**, 모음 앞에는 **'a'**.  
-참고: ["영어 관사(a/an, the)를 쓰면서 잘 틀리는 10가지 경우"](http://raccoonenglish.tistory.com/166)
+명사 자리에 **what**, 명사를 부연 설명할 때 **which**, 이런거 신경 안쓰려면 that.
+
+> This is **what** you came for.  
+> This is a MacBook **which** I first coded on.
+
+동명사를 이용하면 시간을 설명하는 부사절을 짧게 만들 수 있음.
+
+> Fasten your seat belt when **you are driving** a car.  
+> Fasten your seat belt when **driving** a car.
 
 #### Expressions
+
+##### Frequently used adverbs
+* basically (기본적으로, 근본적으로, 원래)
+* obviously (명백히, 분명히, 확실히)
+* technically (엄밀히 말하면, 기술적으로)
 
 ##### Used in informal speech
 * be gonna (be going to)
 * wanna (want to)
 * kinda (kind of)
-
-##### 자주 쓰이는 부사
-* basically (기본적으로, 근본적으로, 원래)
-* obviously (명백히, 분명히, 확실히)
-* definitely (명확히, 단호하게, 한정적으로)
-* technically (엄밀히 말하면, 기술적으로)
-* occasionally (가끔, 때때로, 이따금)
