@@ -14,8 +14,8 @@
 명사 역할로는 what절을 쓰고, 형용사 역할로는 which절을 씀.  
 이런거 신경 안쓰고 무난하게 쓰는 게 that절.
 
-> This is **what** you came for.  
-> This is a MacBook **which** I first coded on.
+> This is **what you came for**.  
+> This is a MacBook **which I first coded on**.
 
 동명사를 이용하면 시간을 설명하는 부사절을 짧게 만들 수 있음.
 
