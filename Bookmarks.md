@@ -38,6 +38,7 @@
 ###### [Mac OS X Manual Pages](https://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/) - Apple Inc.
 ###### [AppleScript Language Guide](https://developer.apple.com/library/mac/documentation/AppleScript/Conceptual/AppleScriptLangGuide/) - Apple Inc.
 ###### [Braumeister](http://braumeister.org) - Package browser for Homebrew
+###### ['텍스트 선택방식'으로 작동하는 개량된 OS X 팝업 사전](http://macnews.tistory.com/1991) - Back to the Mac
 
 #### Bash & Zsh
 ###### [고급 Bash 스크립팅 가이드](https://wiki.kldp.org/HOWTO/html/Adv-Bash-Scr-HOWTO/) - Mendel Cooper
